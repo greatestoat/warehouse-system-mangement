@@ -1,0 +1,44 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Segoe UI", "IBM Plex Sans", ui-sans-serif, system-ui, sans-serif;
+  --color-ink-950: #070b12;
+  --color-ink-900: #0d1420;
+  --color-ink-800: #141c2c;
+  --color-ink-700: #1c2738;
+  --color-ink-600: #2a374c;
+  --color-line: #2d3b52;
+  --color-amber-glow: #f5b942;
+}
+
+html,
+body,
+#root {
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+  background: #070b12;
+  color: #e8eef7;
+  font-family: var(--font-sans);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #2a374c;
+  border-radius: 999px;
+}
+
+.grid-cell:focus-visible {
+  outline: 2px solid #f5b942;
+  outline-offset: 2px;
+}

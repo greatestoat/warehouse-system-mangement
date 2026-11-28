@@ -1,0 +1,12 @@
+{
+  "env": {
+    "DJANGO_SETTINGS_MODULE": "config.settings",
+    "DJANGO_DEBUG": "false",
+    "CORS_ALLOW_ALL_ORIGINS": "false"
+  },
+  "setup_commands": [
+    "python manage.py migrate --noinput",
+    "python manage.py seed_demo"
+  ],
+  "ready_path": "/health/"
+}
